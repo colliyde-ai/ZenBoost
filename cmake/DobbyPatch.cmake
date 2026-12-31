@@ -4,7 +4,7 @@
 # ── Fix 1 (armeabi-v7a): Cpu.h was deleted in 2023 refactor but
 #    registers-arm.h still includes it. ───────────────────────────────────────
 file(WRITE "${DOBBY_SRC}/source/core/arch/Cpu.h"
-    "#pragma once\n#include \CpuRegister.h\\n")
+"#pragma once\n#include \CpuRegister.h\\n")
 
 # ── Fix 2 (arm64-v8a): closure_bridge_arm64.asm loads the address of the
 #    external symbol common_closure_bridge_handler using Apple Mach-O
